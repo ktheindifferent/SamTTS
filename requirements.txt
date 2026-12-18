@@ -16,7 +16,7 @@ pyyaml
 fsspec>=2021.04.0
 # deps for examples
 flask
-gunicorn==20.1.0
+gunicorn==22.0.0
 # deps for inference
 pysbd
 # deps for notebooks
